@@ -1,9 +1,12 @@
-.Rproj.user
+# RStudio
+.Rproj.user/
 .Rhistory
 .RData
 .Ruserdata
+.positai/
 
-/.quarto/
+# Quarto
+.quarto/
 **/*.quarto_ipynb
 
 # Quarto / knitr cache
@@ -13,4 +16,3 @@ _freeze/
 # Quarto intermediates
 *.markdown
 *.knit.md
-.positai
